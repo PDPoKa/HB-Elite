@@ -1,0 +1,17 @@
+{
+  "name": "HB Elite",
+  "short_name": "HB Elite",
+  "description": "Sport-Abi, Gym und Handball Performance Hub",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#070a0f",
+  "theme_color": "#070a0f",
+  "icons": [
+    {
+      "src": "/icons/hb-elite-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
